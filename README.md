@@ -1,4 +1,5 @@
 ## Hi there 👋
+<img src="[https://media.tenor.com/BoeXEl62F6QAAAAC/surtr-arknights.gif](https://tenor.com/view/coca-cola-coca-cat-cat-meme-cat-memes-gif-4953552370550323541)" style="height:190px" />
 
 <!--
 **IlhamTegar/ilhamtegar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
