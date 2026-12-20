@@ -1,5 +1,9 @@
 ## Hi there 👋
-<img src="https://media1.tenor.com/m/RL6Nos7yOVUAAAAC/coca-cola-coca.gif" style="height:190px" />
+<br>
+<div style ="display:flex;" align="center">
+  <img src="https://media1.tenor.com/m/RL6Nos7yOVUAAAAC/coca-cola-coca.gif" style="height:190px" />
+</div>
+<br/>
 
 <!--
 **IlhamTegar/ilhamtegar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
